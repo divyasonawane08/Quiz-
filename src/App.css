@@ -1,0 +1,146 @@
+/* CENTER CONTAINER */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f4f8;
+  padding: 20px;
+}
+
+/* QUIZ CARD (SQUARE FORMAT) */
+.quiz-card {
+  width: 450px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 25px 30px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  text-align: center;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* PROGRESS BAR */
+.progress-bar-container {
+  width: 100%;
+  background: #e0e0e0;
+  height: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: #3182ce;
+  width: 0%;
+  border-radius: 10px;
+  transition: width 0.5s ease-in-out;
+}
+
+/* QUESTION */
+.question {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 15px 0 20px 0;
+}
+
+/* OPTIONS */
+.options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.option {
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid #e0e0e0;
+  background: #fafafa;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.25s ease;
+}
+
+.option:hover {
+  background: #ebf4ff;
+}
+
+.option.selected {
+  background: #3182ce;
+  border-color: #225ea8;
+  color: white;
+}
+
+.option.correct {
+  background: #38a169 !important;
+  border-color: #2f855a !important;
+  color: white !important;
+}
+
+.option.wrong {
+  background: #e53e3e !important;
+  border-color: #c53030 !important;
+  color: white !important;
+}
+
+/* BUTTONS */
+.submit-btn {
+  background: #2b6cb0;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.submit-btn:hover {
+  background: #1a4d8c;
+}
+
+.submit-btn:disabled {
+  background: #9bb7d6;
+}
+
+.restart-btn {
+  background: #48bb78;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.restart-btn:hover {
+  background: #2f855a;
+}
+
+.restart-link {
+  background: transparent;
+  border: none;
+  color: #3182ce;
+  font-size: 14px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.restart-link:hover {
+  text-decoration: underline;
+}
+
+/* LOADER */
+.loader {
+  text-align: center;
+  font-size: 22px;
+  color: #2d3748;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
